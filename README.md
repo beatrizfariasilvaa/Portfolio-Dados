@@ -1,6 +1,6 @@
 # Bem-vindos/as ao meu Portfólio de Dados.
 
-Olá, me chamo Beatriz Farias e sou estudante de graduação de Inteligência Artificial pela Universidade Federal de Pernambuco. Atualmente, atuo como desenvolvedora na distribuidora de produtos hospitalares Safe Soluções Tecnológicas. Minha paixão se encontra na predição e analise de dados e estou em constante participação em projetos dessa área. Você pode encontrar um pouco mais sobre eles abaixo.  
+Olá, me chamo Beatriz Farias e sou estudante de graduação de Inteligência Artificial pela Universidade Federal de Pernambuco. Atualmente, atuo como Interna de Engenheira de IA no Centro de Inteligência Artificial da UNICAP. Minha paixão se encontra na predição e analise de dados, onde estou em constante participação em projetos dessa área. Você pode encontrar um pouco mais sobre eles abaixo.  
 
 ## Projetos
 
