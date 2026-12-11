@@ -1,7 +1,4 @@
 # Bem-vindos/as ao meu Portfólio de Dados.
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/03208818-4600-4da8-b92e-f55f33d6b388"/ width=50% height=50%>
-</p>
 
 Olá, me chamo Beatriz Farias e sou estudante de graduação de Inteligência Artificial pela Universidade Federal de Pernambuco. Atualmente, atuo como desenvolvedora na distribuidora de produtos hospitalares Safe Soluções Tecnológicas. Minha paixão se encontra na predição e analise de dados e estou em constante participação em projetos dessa área. Você pode encontrar um pouco mais sobre eles abaixo.  
 
@@ -9,7 +6,7 @@ Olá, me chamo Beatriz Farias e sou estudante de graduação de Inteligência Ar
 
 ### DATA ANALYSIS
 #### <a href="https://github.com/beatrizfariasilva/Analise_Stockwise"> Análise de Descontinuidade de Produtos - Stockwise </a>
-- **Descrição**: This is a data analysis project utilizando Python que inclui etapas de limpeza de dados, análise exploratória e conclusões de mercado baseadas nos dados da Stockwise (mercearia).
+- **Descrição**: Esse é um projeto de análise de dados utilizando Python que inclui etapas de limpeza de dados, análise exploratória e conclusões de mercado baseadas nos dados da Stockwise (mercearia).
 - **Objetivo**: Identificar se características do produto, volume de vendas, giro de estoque, capital imobilizado ou categoria, ajudam a explicar por que um produto acaba com status descontinuado ou em atraso, com base em dados coletados entre fevereiro de 2024 e fevereiro de 2025.
 - **Resultados**:
   - Nenhuma das hipóteses testáveis (H1 e H3) foi sustentada pelos dados. As variáveis analisadas não diferenciam estatisticamente produtos ativos, descontinuados ou em atraso.
@@ -21,5 +18,5 @@ Olá, me chamo Beatriz Farias e sou estudante de graduação de Inteligência Ar
 - Atualmente, estou aprofundando no deploy de modelos de machine learning via nuvem
 
 ### CONTATO
-- <a href="https://www.linkedin.com/in/beatrizfariasilva/"> Linkedin </a>
+- <a href="https://www.linkedin.com/in/beatrizfariasilvaa/"> Linkedin </a>
 - <a href="beatrizfariasilva1@gmail.com"> E-mail </a>
